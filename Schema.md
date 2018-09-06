@@ -69,7 +69,7 @@
 ### Likes => Playlists => belongs_to :playlist
 
 
-\* As _likeable_type_ expects an output that would reference to either "song", "playlist", a playlist would be automatically added to a user's playlist lists after:
+\* As _likeable_type_ expects an output that would reference to either "song" or "playlist", a playlist would be automatically added to a user's playlist lists after:
 
 (1) the user creates a playlist with his/her own songs OR songs uploaded by other users, OR;
 
