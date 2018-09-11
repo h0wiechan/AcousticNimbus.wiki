@@ -15,8 +15,9 @@
 |     column name     | data type |      details     |
 |:--------------------|:----------|:-----------------|
 |          id         |  integer  | p-key            |
+| followed_account_id |  integer  | not null         |
 |      follower_id    |  integer  | not null         |
-|       account_id    |  integer  | not null         |
+
 
 # Songs
 |  column name | data type |      details     |
@@ -57,7 +58,7 @@
 |       id      |  integer  | p-key            |
 |      name     |  string   | not null         |
 |      genre    |  string   | not null         |
-|      type     |  string   | not null         |
+|     purposess   |  string   | not null         |
 |  availability |  boolean  | not null         |
 |  release_date |  string   | not null         |
 |   creator_id  |  integer  | not null, f-key  |
