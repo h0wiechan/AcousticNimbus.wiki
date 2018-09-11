@@ -5,8 +5,8 @@
 |       username      |   string  | not null, unique    |
 |    password_digest  |   string  | not null            |
 |    session_token    |   string  | not null, unique    |
-|       premium       |  boolean  | not null            |
-|       history       |   array   | not null, maximum: 5|
+
+
 ### Users => Follows => Users => has_many :followers
 ### Users => Follows => Users => has_many :followings
 ### Likes => Users => has_many :likes
@@ -25,12 +25,10 @@
 |      id      |  integer  | p-key            |
 |     genre    |   string  | not null         |
 |  description |   string  |                  |
-|  song_length |  integer  | not null         |
 | availability |  boolean  | not null         |
 |   artist_id  |  integer  | not null, f-key  |
 |  playlist_id |  integer  | not null, f-key  |
-|   file_name  |  string   | not null         |
-|   file_size  |    int    | not null         |
+
 ### Songs => Playlists => belongs_to :original_playlist (need this?)
 ### Songs <=> Playlist Memberships <=> Playlists <=> has_many :playlists
 ### Likes => Songs => has_many :likes
@@ -58,7 +56,7 @@
 |       id      |  integer  | p-key            |
 |      name     |  string   | not null         |
 |      genre    |  string   | not null         |
-|     purposess   |  string   | not null         |
+|     purposes  |  string   | not null         |
 |  availability |  boolean  | not null         |
 |  release_date |  string   | not null         |
 |   creator_id  |  integer  | not null, f-key  |
